@@ -40,33 +40,45 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Muniyasamy Laundry",
-    "description": "Laundry services in Madurai with online booking and order updates.",
-    "telephone": "+91-9843911292",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Muniyasamy Laundry Service, Kulamangalam Main Rd, Anbu Nagar, S Alangulam",
-      "addressLocality": "Madurai",
-      "addressRegion": "Tamil Nadu",
-      "postalCode": "625017",
-      "addressCountry": "IN"
-    }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
     "@type": "DryCleaningOrLaundry",
-    "name": "Muniyasamy Laundry",
+    "@id": "https://muniyasamy-laundry.vercel.app/#localbusiness",
+    "name": "Muniyasamy Laundry Services",
+    "url": "https://muniyasamy-laundry.vercel.app/",
     "telephone": "+91-9843911292",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Muniyasamy Laundry Service, Kulamangalam Main Rd, Anbu Nagar, S Alangulam",
+      "streetAddress": "Kulamangalam Main Road, Anbu Nagar, S Alangulam",
       "addressLocality": "Madurai",
       "addressRegion": "Tamil Nadu",
       "postalCode": "625017",
       "addressCountry": "IN"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Laundry Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Clothes Washing"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Steam Ironing"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Doorstep Pickup and Delivery"
+          }
+        }
+      ]
     }
   }
   </script>
