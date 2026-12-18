@@ -163,35 +163,14 @@ def build_index(published_posts: list) -> str:
 
 def build_sitemap(published_posts: list) -> str:
     static_pages = [
-        ("https://laundryday.au/", "2026-03-02", "weekly", "1.0"),
-        ("https://laundryday.au/brunswick-east", "2026-03-02", "weekly", "0.9"),
-        ("https://laundryday.au/st-albans", "2026-03-02", "weekly", "0.9"),
-        ("https://laundryday.au/maribyrnong", "2026-03-02", "weekly", "0.9"),
-        ("https://laundryday.au/blog", "2026-03-02", "weekly", "0.8"),
+        "https://muniyasamy-laundry.vercel.app/",
+        "https://muniyasamy-laundry.vercel.app/privacy",
     ]
 
     urls = []
-    for loc, lastmod, freq, priority in static_pages:
+    for loc in static_pages:
         urls.append(f"""  <url>
     <loc>{loc}</loc>
-    <lastmod>{lastmod}</lastmod>
-    <changefreq>{freq}</changefreq>
-    <priority>{priority}</priority>
-  </url>""")
-
-    for post in published_posts:
-        urls.append(f"""  <url>
-    <loc>https://laundryday.au/blog/{post['slug']}</loc>
-    <lastmod>{post['date']}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>""")
-
-    urls.append("""  <url>
-    <loc>https://laundryday.au/privacy.html</loc>
-    <lastmod>2026-03-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
   </url>""")
 
     return f"""<?xml version="1.0" encoding="UTF-8"?>

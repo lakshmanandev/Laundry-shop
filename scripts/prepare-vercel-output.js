@@ -15,7 +15,7 @@ if (!existsSync(path.join(portalBuild, 'index.html'))) {
 rmSync(output, { recursive: true, force: true });
 mkdirSync(output, { recursive: true });
 
-for (const file of ['index.html', 'privacy.html', 'robots.txt']) {
+for (const file of ['index.html', 'privacy.html', 'robots.txt', 'sitemap.xml']) {
   cpSync(path.join(root, file), path.join(output, file));
 }
 
